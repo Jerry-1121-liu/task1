@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>任务管理</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>任务管理清单</h1>
+    <div class="input-box">
+      <input type="text" id="taskInput" placeholder="请输入任务内容">
+      <button id="addBtn">添加任务</button>
+    </div>
+    <div class="filter">
+  <button data-filter="all">全部</button>
+  <button data-filter="active">未完成</button>
+  <button data-filter="completed">已完成</button>
+</div>
+    <ul id="taskList"></ul>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
